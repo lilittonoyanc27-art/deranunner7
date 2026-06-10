@@ -1,0 +1,6 @@
+{
+  "name": "Pronombres - Իսպաներեն Դերանուններ",
+  "description": "Իսպաներեն դերանունների ուսուցման ինտերակտիվ հարթակ՝ տեսությամբ և 6 հուզիչ կրթական խաղերով։",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
